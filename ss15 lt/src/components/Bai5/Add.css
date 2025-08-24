@@ -1,0 +1,15 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+}
+.title{
+    font-size: 20px;
+    font-weight: bold;
+}
+.btnAdd{
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    height: 30px;
+    border-radius: 5px;
+}

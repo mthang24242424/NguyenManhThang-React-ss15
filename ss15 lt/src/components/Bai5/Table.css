@@ -1,0 +1,56 @@
+.tableRender{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tableRender td{
+    border-bottom: 2px solid black;
+    padding: 10px;
+}
+
+thead{
+    color: rgb(65, 129, 129);
+}
+
+tbody{
+    color: rgb(63, 106, 106);
+}
+
+.btnStatus {
+  border-radius: 5px;
+  border: 1px solid rgb(28, 90, 69);
+  color: white;
+  padding: 5px 10px;
+}
+
+.btnStatus.active {
+  background-color: gold;
+  color: rgb(25, 18, 18);
+}
+
+.btnStatus.inactive {
+  background-color: crimson;
+  color: rgb(25, 18, 18);
+}
+
+.btnBlock{
+    background-color: rgb(160, 188, 238);
+    border-radius: 5px;
+    border: 1px solid rgb(131, 81, 143);
+    color: rgb(136, 45, 45);
+}
+
+.btnEdit{
+    background-color: rgb(204, 196, 37);
+    border-radius: 5px;
+    border: 1px solid rgb(28, 90, 69);
+    color: rgb(136, 45, 45);
+    margin: 0 10px;
+}
+
+.btnDelete{
+    background-color: rgb(230, 21, 21);
+    border-radius: 5px;
+    border: 1px solid rgb(28, 90, 69);
+    color: rgb(136, 45, 45);
+}

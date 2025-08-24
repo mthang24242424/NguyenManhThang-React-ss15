@@ -1,0 +1,17 @@
+.page{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    gap: 5px;
+}
+.btnPage{
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid rgb(63, 182, 182);
+}
+.btnChoose{
+    background-color: rgb(135, 66, 200);
+    color: white;
+}

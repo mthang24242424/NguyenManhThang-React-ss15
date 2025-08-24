@@ -1,0 +1,21 @@
+.sas{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+.choose{
+    width: 140px;
+    text-align: center;
+    height: 25px;
+    border-radius: 5px;
+    border: 1px solid pink;
+}
+
+.find{
+    width: 220px;
+    text-align: center;
+    height: 22px;
+    border-radius: 5px;
+    border: 1px solid pink;
+}
